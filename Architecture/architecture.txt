@@ -1,0 +1,59 @@
+                    FRAUD DETECTION DATA ENGINEERING PIPELINE
+
+
+                                BATCH PIPELINE
+
+        +------------------+
+        |  Raw CSV Files   |
+        | transactions.csv |
+        | customers.csv    |
+        | merchants.csv    |
+        +------------------+
+                  |
+                  v
+        +------------------+
+        |  Bronze Layer    |
+        | Raw Data Ingest  |
+        +------------------+
+                  |
+                  v
+        +------------------+
+        |  Silver Layer    |
+        | Cleaning         |
+        | Validation       |
+        | Fraud Logic      |
+        +------------------+
+                  |
+                  v
+        +------------------+
+        |   Gold Layer     |
+        | Fraud Analytics  |
+        | Reporting Tables |
+        +------------------+
+
+
+
+                           STREAMING ARCHITECTURE
+
+        +------------------+
+        | Python Producer  |
+        | Transaction Gen  |
+        +------------------+
+                  |
+                  v
+        +------------------+
+        | Streaming Input  |
+        | JSON Files       |
+        +------------------+
+                  |
+                  v
+        +---------------------------+
+        | PySpark Structured Stream |
+        | Real-Time Fraud Logic     |
+        +---------------------------+
+                  |
+                  v
+        +------------------+
+        | Fraud Detection  |
+        | Streaming Output |
+        +------------------+

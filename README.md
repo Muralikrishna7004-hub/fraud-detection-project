@@ -26,7 +26,6 @@ The project was built using PySpark, Databricks, Python, and AWS streaming conce
 - Python
 - PySpark
 - Databricks
-- Delta Lake
 - AWS Kinesis (Streaming Architecture)
 - Pandas
 - SQL
